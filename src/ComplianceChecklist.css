@@ -1,0 +1,182 @@
+.compliance-checklist {
+    background: #f5f7fa;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  .checklist-header {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .back-btn {
+    padding: 8px 16px;
+    background: #e0e0e0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .checklist-header h2 {
+    margin: 0;
+    flex: 1;
+  }
+  
+  .progress-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .progress-bar {
+    width: 100%;
+    height: 30px;
+    background: #e0e0e0;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.3s ease;
+  }
+  
+  .progress-text {
+    margin: 0;
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  .deadline-warning {
+    background: #fff3cd;
+    border-left: 4px solid #f39c12;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+  
+  .deadline-warning strong {
+    color: #c0940a;
+  }
+  
+  .deadline-warning p {
+    margin: 8px 0 0 0;
+    color: #856404;
+  }
+  
+  .tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+  
+  .task-item {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border-left: 4px solid #667eea;
+    transition: all 0.2s;
+  }
+  
+  .task-item.completed {
+    opacity: 0.7;
+    border-left-color: #27ae60;
+  }
+  
+  .task-item.completed h3 {
+    text-decoration: line-through;
+    color: #999;
+  }
+  
+  .task-checkbox {
+    width: 20px;
+    height: 20px;
+    margin-top: 5px;
+    cursor: pointer;
+  }
+  
+  .task-content {
+    flex: 1;
+  }
+  
+  .task-content h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+  }
+  
+  .task-content p {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #666;
+  }
+  
+  .task-content small {
+    color: #999;
+    font-size: 12px;
+  }
+  
+  .task-status {
+    font-weight: 600;
+    color: #667eea;
+    white-space: nowrap;
+    padding: 4px 8px;
+    background: #f0f2ff;
+    border-radius: 4px;
+  }
+  
+  .task-item.completed .task-status {
+    color: #27ae60;
+    background: #f0fff0;
+  }
+  
+  .registration-number-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  .registration-number-section h3 {
+    margin-top: 0;
+  }
+  
+  .reg-input-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .reg-input-group input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  .save-btn {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .save-btn:hover {
+    background: #229954;
+  }
+  
